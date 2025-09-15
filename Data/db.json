@@ -1,0 +1,19 @@
+{
+  "mydata": [
+    {
+      "title": "water bottle",
+      "price": 100,
+      "id": 5
+    },
+    {
+      "title": "t-shirt",
+      "price": 200,
+      "id": 6
+    },
+    {
+      "title": "ball",
+      "price": 350,
+      "id": 7
+    }
+  ]
+}
